@@ -1,0 +1,42 @@
+# ============================================================
+# requirements.txt — Python Package Dependencies
+#
+# Install all with: pip install -r requirements.txt
+# Railway reads this automatically on every deployment.
+# ============================================================
+
+# Core Django framework
+Django==5.2.14
+
+# Django REST Framework — for building JSON APIs
+djangorestframework==3.17.1
+
+# JWT Authentication — secure token-based login system
+djangorestframework-simplejwt==5.5.1
+
+# CORS headers — allows React frontend to call Django API
+django-cors-headers==4.9.0
+
+# Reads .env file for local environment variables
+python-dotenv==1.2.2
+
+# PostgreSQL driver — needed on Railway (production database)
+psycopg2-binary==2.9.12
+
+# Converts Railway's DATABASE_URL into Django database config
+dj-database-url==3.1.2
+
+# Serves Django static files in production without Nginx
+whitenoise==6.12.0
+
+# Production web server — Railway uses this to run Django
+gunicorn==26.0.0
+
+# Image upload support for product images
+Pillow==12.2.0
+
+# PyJWT — required by djangorestframework-simplejwt
+PyJWT==2.12.1
+
+# HTTP requests library — used for Paystack API calls
+requests==2.34.2

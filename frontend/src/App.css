@@ -1,0 +1,81 @@
+/* ============================================================
+   App.css — Global Styles for the E-Commerce Website
+   ============================================================ */
+
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* CSS Variables — change these to restyle the entire site */
+:root {
+  --primary: #ff5c00;
+  --primary-dark: #e05200;
+  --dark: #0a0a0a;
+  --card-bg: #111111;
+  --text: #f0ede6;
+  --text-muted: #888888;
+  --border: rgba(255, 255, 255, 0.08);
+  --success: #1dbf73;
+  --error: #ff4444;
+  --warning: #ffb800;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--dark);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+/* Selection */
+::selection {
+  background: var(--primary);
+  color: #fff;
+}

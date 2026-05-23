@@ -1,0 +1,41 @@
+# ============================================================
+# .gitignore — Files Git Should NEVER Upload to GitHub
+# ============================================================
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Django sensitive files
+*.sqlite3
+.env
+.env.*
+media/
+staticfiles/
+
+# Node / React
+frontend/node_modules/
+node_modules/
+frontend/build/
+build/
+dist/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
